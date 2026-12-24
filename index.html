@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaipur Daru Bottle Drop - Premium Liquor, Wine & Beer Delivery</title>
+<meta name="description" content="Jaipur Daru Bottle Drop (जयपुर दारू बोतल ड्रॉप) - Fast and authentic liquor, wine, and beer delivery in Jaipur. 24/7 ordering.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 21+ Age Verification Popup -->
+    <div id="age-modal" class="modal">
+        <div class="modal-content">
+            <h2 class="gold-text">Age Verification</h2>
+            <p>इस वेबसाइट पर जाने के लिए आपकी उम्र <strong>21 वर्ष या उससे अधिक</strong> होनी चाहिए।</p>
+            <p class="sub-text">You must be 21+ years old to access this website.</p>
+            <div class="modal-buttons">
+                <button id="btn-yes" class="btn-gold">I am 21+ years old</button>
+                <button id="btn-no" class="btn-outline">I am under 21</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">Jaipur Daru <span>Bottle Drop</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#brands">Brands</a>
+            <a href="#about">About</a>
+        </nav>
+        <div class="header-actions">
+            <button id="cart-btn" class="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="tagline">JAIPUR'S PREMIER DELIVERY</p>
+            <h1>Exquisite Liquor & Wine Collection</h1>
+            <p>Discover authentic whiskeys, vodkas, wines, and beers delivered right to your doorstep.</p>
+            <div class="hero-buttons">
+                <a href="tel:+919509317066" class="btn-gold">📞 Call Now</a>
+                <a href="https://wa.me/919509317066?text=Hello%20Jaipur%20Spirits,%20I%20want%20to%20place%20an%20order." target="_blank" class="btn-whatsapp">💬 WhatsApp Order</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Stats -->
+    <section class="stats">
+        <div class="stat-box">
+            <h3>500+</h3>
+            <p>Products</p>
+        </div>
+        <div class="stat-box">
+            <h3>50+</h3>
+            <p>Authentic Brands</p>
+        </div>
+        <div class="stat-box">
+            <h3>24/7</h3>
+            <p>Fast Delivery</p>
+        </div>
+    </section>
+
+    <!-- Shop & Filter Section -->
+    <section id="shop" class="shop-section">
+        <h2 class="section-title">Featured <span class="gold-text">Products</span></h2>
+        
+        <div class="filter-bar">
+            <input type="text" id="search-input" placeholder="Search whiskey, vodka, rum...">
+            <div class="categories">
+                <button class="cat-btn active" data-category="all">All</button>
+                <button class="cat-btn" data-category="whiskey">Whiskey</button>
+                <button class="cat-btn" data-category="vodka">Vodka</button>
+                <button class="cat-btn" data-category="rum">Rum</button>
+            </div>
+        </div>
+
+        <div id="product-grid" class="product-grid">
+            <!-- JavaScript se products yahan load honge -->
+        </div>
+    </section>
+
+    <!-- Popular Brands -->
+    <section id="brands" class="brands-section">
+        <h2 class="section-title">Popular <span class="gold-text">Brands</span></h2>
+        <div class="brands-grid">
+            <div class="brand-card">Johnnie Walker</div>
+            <div class="brand-card">Jack Daniel's</div>
+            <div class="brand-card">Chivas Regal</div>
+            <div class="brand-card">Absolut</div>
+            <div class="brand-card">Bacardi</div>
+            <div class="brand-card">Jameson</div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="features-section">
+        <div class="feature-card">
+            <h3>Authentic Brands</h3>
+            <p>Genuine products sourced from authorized distributors.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Fast Delivery</h3>
+            <p>Quick delivery across Jaipur & nearby areas with careful handling.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Legal Compliance</h3>
+            <p>Fully licensed and strictly following all 21+ age regulations.</p>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="close-cart">✖️</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-msg">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>₹<span id="total-price">0</span></span>
+            </div>
+            <button id="checkout-btn" class="btn-whatsapp full-width">Order on WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p class="responsible"><strong>Drink Responsibly:</strong> This website is for adults aged 21 years or above. Never drink and drive.</p>
+        <p class="copyright">© 2026 Jaipur Daru Bottle Drop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
